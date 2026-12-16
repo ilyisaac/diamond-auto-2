@@ -6,12 +6,6 @@
 3. Type `npm install` (first time only), then `npm run dev`.
 4. Open the address it shows, usually http://localhost:5173
 
-## Manage cars from your phone or computer (recommended)
-Open `https://YOUR-SITE.vercel.app/admin`.
-
-**First time only** (about 3 minutes): the page shows how to create a GitHub token. Choose only the
-`diamond-auto` repository and give it "Contents: Read and write". Paste the token and press Connect.
-It is saved in that browser only. Do this once on each device you use.
 
 Then:
 - **Add a car:** Add a car, choose the photos, fill in the form, Publish.
